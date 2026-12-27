@@ -226,6 +226,135 @@
         <mxCell id="aL8uGZOekifygWqs2_yw-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" vertex="1">
           <mxGeometry height="30" width="65" x="978" y="190" as="geometry" />
         </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-55" parent="1" style="shape=table;tableRender=collapsed;startSize=30;container=1;collapsible=0;childLayout=tableLayout;strokeColor=default;fontSize=16;" value="BẢNG ĐÁNH GIÁ MỨC ĐỘ ĐỐNG GÓP CỦA TỪNG THÀNH VIÊN" vertex="1">
+          <mxGeometry height="310" width="900" x="590" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-56" parent="aL8uGZOekifygWqs2_yw-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="40" width="900" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-57" parent="aL8uGZOekifygWqs2_yw-56" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Họ và Tên" vertex="1">
+          <mxGeometry height="40" width="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-58" parent="aL8uGZOekifygWqs2_yw-56" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="MSSV" vertex="1">
+          <mxGeometry height="40" width="300" x="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-59" parent="aL8uGZOekifygWqs2_yw-56" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Mức độ tham gia" vertex="1">
+          <mxGeometry height="40" width="300" x="600" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-60" parent="aL8uGZOekifygWqs2_yw-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="40" width="900" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-61" parent="aL8uGZOekifygWqs2_yw-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Lương Vũ Phúc Cường&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-62" parent="aL8uGZOekifygWqs2_yw-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="079207032763" vertex="1">
+          <mxGeometry height="40" width="300" x="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-63" parent="aL8uGZOekifygWqs2_yw-60" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="100%" vertex="1">
+          <mxGeometry height="40" width="300" x="600" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-64" parent="aL8uGZOekifygWqs2_yw-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="40" width="900" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-65" parent="aL8uGZOekifygWqs2_yw-64" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Trần Huỳnh Hoàng Tú" vertex="1">
+          <mxGeometry height="40" width="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-66" parent="aL8uGZOekifygWqs2_yw-64" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="080207010677" vertex="1">
+          <mxGeometry height="40" width="300" x="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-67" parent="aL8uGZOekifygWqs2_yw-64" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="100%" vertex="1">
+          <mxGeometry height="40" width="300" x="600" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-68" parent="aL8uGZOekifygWqs2_yw-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="40" width="900" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-69" parent="aL8uGZOekifygWqs2_yw-68" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Nguyễn Thị Bích Tiên&amp;nbsp;" vertex="1">
+          <mxGeometry height="40" width="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-70" parent="aL8uGZOekifygWqs2_yw-68" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="058306002106" vertex="1">
+          <mxGeometry height="40" width="300" x="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-71" parent="aL8uGZOekifygWqs2_yw-68" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="100%" vertex="1">
+          <mxGeometry height="40" width="300" x="600" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-72" parent="aL8uGZOekifygWqs2_yw-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="40" width="900" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-73" parent="aL8uGZOekifygWqs2_yw-72" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Hồ Đắc Tuấn Kiệt" vertex="1">
+          <mxGeometry height="40" width="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-74" parent="aL8uGZOekifygWqs2_yw-72" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="046207003084" vertex="1">
+          <mxGeometry height="40" width="300" x="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-75" parent="aL8uGZOekifygWqs2_yw-72" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="100%" vertex="1">
+          <mxGeometry height="40" width="300" x="600" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-76" parent="aL8uGZOekifygWqs2_yw-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="40" width="900" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-77" parent="aL8uGZOekifygWqs2_yw-76" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Ngô Hà Đức Tuấn" vertex="1">
+          <mxGeometry height="40" width="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-78" parent="aL8uGZOekifygWqs2_yw-76" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="079207036081" vertex="1">
+          <mxGeometry height="40" width="300" x="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-79" parent="aL8uGZOekifygWqs2_yw-76" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="100%" vertex="1">
+          <mxGeometry height="40" width="300" x="600" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-80" parent="aL8uGZOekifygWqs2_yw-55" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;strokeColor=inherit;collapsible=0;dropTarget=0;fillColor=none;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=16;" vertex="1">
+          <mxGeometry height="40" width="900" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-81" parent="aL8uGZOekifygWqs2_yw-80" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="Nguyễn Hoàng Thanh Vân" vertex="1">
+          <mxGeometry height="40" width="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-82" parent="aL8uGZOekifygWqs2_yw-80" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="079307040205" vertex="1">
+          <mxGeometry height="40" width="300" x="300" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aL8uGZOekifygWqs2_yw-83" parent="aL8uGZOekifygWqs2_yw-80" style="shape=partialRectangle;html=1;whiteSpace=wrap;connectable=0;strokeColor=inherit;overflow=hidden;fillColor=none;pointerEvents=1;fontSize=16;" value="100%" vertex="1">
+          <mxGeometry height="40" width="300" x="600" as="geometry">
+            <mxRectangle height="40" width="300" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

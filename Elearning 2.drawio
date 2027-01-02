@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Trang-1" id="ocHopZJZiMjGpcFLbRPj">
-    <mxGraphModel dx="1745" dy="504" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2781" dy="1030" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -58,7 +58,7 @@
         <mxCell id="oYH0iPaQlem6uDfEoN_f-14" parent="ICc1ohRLh8zJLUWoWed6-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="+ addEmployee(): void" vertex="1">
           <mxGeometry height="18" width="260" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="oYH0iPaQlem6uDfEoN_f-17" parent="ICc1ohRLh8zJLUWoWed6-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="+ setManager(): bool" vertex="1">
+        <mxCell id="oYH0iPaQlem6uDfEoN_f-17" parent="ICc1ohRLh8zJLUWoWed6-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="+ setManager(): void" vertex="1">
           <mxGeometry height="30" width="260" y="148" as="geometry" />
         </mxCell>
         <mxCell id="oYH0iPaQlem6uDfEoN_f-12" edge="1" parent="ICc1ohRLh8zJLUWoWed6-9" style="endArrow=none;html=1;strokeWidth=2;arrowRoom=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
